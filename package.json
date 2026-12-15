@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-retention-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo MVP Académico: Sistema SaaS de Seguimiento Automatizado de Clientes en WhatsApp",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

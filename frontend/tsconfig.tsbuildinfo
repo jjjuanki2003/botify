@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/clientdrawer.tsx","./src/components/csatanalytics.tsx","./src/components/dispatchersandbox.tsx","./src/components/kanbanboard.tsx","./src/components/simulatormodal.tsx"],"version":"5.9.3"}
